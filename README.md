@@ -18,16 +18,16 @@
 * **Assigned Dataset:** `Bangla Movie Comments - Dataset.csv`
 * **Task:** 3-Class Sentiment Analysis (`0`: Negative, `1`: Positive, `2`: Neutral)
 * **Language:** Bangla (Bangla script)
-* **Preprocessing Summary:** Dropped 8 empty spreadsheet summary columns and 1 missing-label row, applied Unicode NFC normalization and whitespace cleanup, and removed conflicting-label comments and exact duplicates to prevent data leakage.
+* **Preprocessing Summary:** Dropped 8 empty spreadsheet summary columns and 1 missing-label row, applied Unicode NFC normalization and whitespace cleanup, and removed 186 conflicting-label texts (372 rows) and 102 exact duplicates to prevent data leakage.
 * **Final Clean Size & Split:** `8,526` unique comments (`Negative: 2,871`, `Positive: 2,880`, `Neutral: 2,775`), split using a fixed stratified `70 / 15 / 15` split (`SEED = 42`):
   * **Train:** 5,968
   * **Validation:** 1,279
   * **Test:** 1,279
 
-## 3. Public Kaggle Notebook
+## 3. Project Links
 
-* **Kaggle Notebook Title:** `CSE475_Fall2026_Group_08`
-* **Public Link:** <https://www.kaggle.com/code/abidmahmudhimel/cse475-fall2026-group-08>
+* **Public Kaggle Notebook (`CSE475_Fall2026_Group_08`):** <https://www.kaggle.com/code/abidmahmudhimel/cse475-fall2026-group-08>
+* **Public GitHub Repository:** <https://github.com/Hridil/CSE475_Fall2026_Group_08.>
 
 ## 4. Test-Set Results Summary
 
@@ -39,7 +39,7 @@ Both models were fine-tuned on the exact same stratified split (`max_length = 12
 | **Model 2: BanglaBERT** | `csebuetnlp/banglabert` | **87.18%** | 87.18% | 87.17% | **87.14%** | 87.17% | 249.0s (4.15 min) | Kaggle Tesla T4 GPU |
 
 * **Minimum Performance Requirement (`> 70%` Test Accuracy & Macro F1):** **PASSED** by both models.
-* **Key Finding:** BanglaBERT outperformed mBERT by **+2.50%** in Test Accuracy and **+2.47%** in Macro F1 while training **37.2% faster**, benefiting from Bangla-specific pre-training and vocabulary.
+* **Key Finding:** BanglaBERT outperformed mBERT by **+2.50%** in Test Accuracy and **+2.47%** in Macro F1 while training **37.2% faster**, reducing Positive–Negative cross-polarity errors by **41.9%**.
 
 ## 5. Repository Structure
 
@@ -52,6 +52,7 @@ CSE475_Fall2026_Group_08/
 ├── report/
 │   ├── CSE475_Fall2026_Group_08_Report.pdf
 │   └── source/
+│       └── CSE475_Fall2026_Group_08_Report.docx
 └── results/
     ├── eda_plots.png
     ├── loss_curve_mBERT.png

@@ -35,11 +35,11 @@ Both models were fine-tuned on the exact same stratified split (`max_length = 12
 
 | Model | Hugging Face ID | Test Accuracy | Macro Precision | Macro Recall | Macro F1 | Weighted F1 | Training Time | Hardware |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Model 1: mBERT** | `bert-base-multilingual-cased` | **84.68%** | 84.69% | 84.68% | **84.67%** | 84.68% | 400.7s (6.68 min) | Kaggle Tesla T4 GPU |
-| **Model 2: BanglaBERT** | `csebuetnlp/banglabert` | **87.18%** | 87.18% | 87.17% | **87.14%** | 87.17% | 255.0s (4.25 min) | Kaggle Tesla T4 GPU |
+| **Model 1: mBERT** | `bert-base-multilingual-cased` | **84.68%** | 84.69% | 84.68% | **84.67%** | 84.68% | 396.4s (6.61 min) | Kaggle Tesla T4 GPU |
+| **Model 2: BanglaBERT** | `csebuetnlp/banglabert` | **87.18%** | 87.18% | 87.17% | **87.14%** | 87.17% | 249.0s (4.15 min) | Kaggle Tesla T4 GPU |
 
 * **Minimum Performance Requirement (`> 70%` Test Accuracy & Macro F1):** **PASSED** by both models.
-* **Key Finding:** BanglaBERT outperformed mBERT by **+2.50%** in Test Accuracy and **+2.47%** in Macro F1 while training **36.4% faster**, benefiting from Bangla-specific pre-training and vocabulary.
+* **Key Finding:** BanglaBERT outperformed mBERT by **+2.50%** in Test Accuracy and **+2.47%** in Macro F1 while training **37.2% faster**, benefiting from Bangla-specific pre-training and vocabulary.
 
 ## 5. Repository Structure
 
